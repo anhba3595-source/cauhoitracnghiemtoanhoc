@@ -1,0 +1,8 @@
+{
+  "name": "Copy of Gemini Vercel Deployer",
+  "description": "A professional tool to help developers configure and deploy Gemini-powered React applications to Vercel with proper environment variables and routing configuration.",
+  "requestFramePermissions": [
+    "camera",
+    "microphone"
+  ]
+}
